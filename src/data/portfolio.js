@@ -12,7 +12,7 @@ export const profile = {
     github: "https://github.com/SiddhantDwivedi1",
     linkedin: "https://linkedin.com/in/siddhantdwivedi25",
   },
-  building: ["React.js", "Tailwind CSS", "JavaScript", "Node.js"],
+  building: ["React.js", "Tailwind CSS", "JavaScript"],
 };
 
 export const principles = [
@@ -75,9 +75,16 @@ export const skills = [
   },
   {
     title: "Backend",
-    items: ["Node.js", "Express.js", "REST APIs", "MongoDB"],
+    items: ["Node.js", "Express.js", "REST APIs", "Firebase Auth + Firestore"],
   },
-  { title: "Tools", items: ["Git", "GitHub", "VS Code", "Vite", "Postman"] },
+  {
+    title: "Databases",
+    items: ["MySQL", "MongoDB"],
+  },
+  {
+    title: "Tools & Platforms",
+    items: [" Git", " GitHub", " VS Code", " npm", " Vercel", " Docker"],
+  },
 ];
 
 export const education = [
